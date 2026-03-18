@@ -12,7 +12,7 @@ client.once('ready', () => {
   console.log(`✅ Bot online como ${client.user.tag}`);
 
   setInterval(() => {
-    const canal = client.channels.cache.get('ID_DO_CANAL');
+    const canal = client.channels.cache.get('1479972518734598277');
     if (canal) {
       canal.send('🔥 Mensagem automática do servidor!');
     }
